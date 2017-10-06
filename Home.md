@@ -7,7 +7,8 @@ roomRequest interfaces with three other systems. Before deploying roomRequest, t
 [api.ai setup](#apiai)
 
 [Exchange Web Services](#ews-requirements)
-Deploy to Heroku -or- generic environment 
+
+[Deploy to Heroku](https://github.com/bdm1981/roomRequest-Spark-Bot/wiki/Deploying-on-Heroku) -or- [Generic Node deployment](https://github.com/bdm1981/roomRequest-Spark-Bot/wiki/Deploying-everywhere-else)
 
 ## Spark Bot
 Obtain a Spark bot token. If you do not know how to do this, follow these [instructions](https://developer.ciscospark.com/bots.html). Save the bot token that was generated, we will it soon.
