@@ -51,4 +51,10 @@ In order for roomRequest to pull free/busy information and book rooms, a service
 ![step 7](https://s3.amazonaws.com/bdm-files/bots/roomRequest/github/ews_step7.png)
 1. You have successfully created your service account and added the **ApplicationImpersonation** role.
 
+## Deploy to Heroku
+If you have never used Heroku before, create a free account [https://www.heroku.com](Here). Because this deployment uses the mLab mongoDB add-on, you will need to have a credit card on file. Since we are using the mLab sandbox, you will not be charged. 
+
+You are now ready to deploy to Heroku! Click the button below to get started.
+
+[![Deploy](https://www.herokucdn.com/deploy/button.svg)](https://heroku.com/deploy?template=https://github.com/bdm1981/roomRequest-Spark-Bot)
   
