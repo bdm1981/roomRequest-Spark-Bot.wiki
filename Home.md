@@ -1,7 +1,5 @@
 roomRequest can be installed in your own node environment or you can quickly deploy on Heroku. Before either of these methods can be used, the following prerequisites need to be met.
 
-roomRequest interfaces with three other systems. Before deploying roomRequest, the following items need to be completed.
-
 [Spark bot setup](#spark-bot)
 
 [api.ai setup](#apiai)
