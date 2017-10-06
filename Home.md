@@ -9,7 +9,7 @@ roomRequest can be installed in your own node environment or you can quickly dep
 [Deploy to Heroku](https://github.com/bdm1981/roomRequest-Spark-Bot/wiki/Deploying-on-Heroku) -or- [Generic Node deployment](https://github.com/bdm1981/roomRequest-Spark-Bot/wiki/Generic-Node-Deployment)
 
 ## Spark Bot
-Obtain a Spark bot token. If you do not know how to do this, follow these [instructions](https://developer.ciscospark.com/bots.html). Save the bot token that was generated, we will it soon.
+Obtain a Spark bot token. If you do not know how to do this, follow these [instructions](https://developer.ciscospark.com/bots.html). Save the bot token that was generated, we will need it soon.
 
 ## api.ai
 api.ai is used to capture input from the user. api.ai allows the order of this information to vary. For example the end user can type: "ORD tomorrow at 1pm" or "book ORD". The first example provided the bot with all the info it needs to lookup an available space. In the second example the date and time were not provided. The bot will continue ask for the missing information.
