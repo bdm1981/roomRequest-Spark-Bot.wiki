@@ -24,10 +24,10 @@ Dialogflow is used to capture input from the user. Dialogflow allows the order o
 1. Once complete, you will be returned to the api.ai console. Click the gear next to the newly created agent.
 
     ![step 3](https://s3.amazonaws.com/bdm-files/bots/roomRequest/github/apiai_step3.png)
-1. Copy the Client access token. This will be needed later when we deploy configure roomRequest.
+1. Confirm that the agent is set to use the V1 API. Copy the Client access token. This will be needed later when we deploy configure roomRequest.
 
     ![step 4](https://s3.amazonaws.com/bdm-files/bots/roomRequest/github/apiai_step4.png)
-1. Click on "Export and Import" and then "Import From ZIP". Upload the roomRequestAPIai.zip file found in this repo's sample folder. This will create the api.ai intents and entities.
+1. Click on "Export and Import" and then "Import From ZIP". Upload the roomRequestDialogFlow.zip file found in this repo's sample folder. This will create the api.ai intents and entities.
 
     ![step 5](https://s3.amazonaws.com/bdm-files/bots/roomRequest/github/apiai_step5.png)   
 1. Once imported you should see the following:
